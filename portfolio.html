@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio - Mohamed Farih | Cybersecurity Projects</title>
+  <meta name="description" content="Cybersecurity portfolio showcasing VAPT projects, security automation tools, and penetration testing case studies">
+  <meta name="keywords" content="cybersecurity portfolio, VAPT projects, penetration testing, security tools">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    .header { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+    html[data-theme="dark"] .header { background: rgba(17, 28, 45, 0.95); }
+    .portfolio-filters .filter-active { background: #1f6392; color: white; }
+    .portfolio-card:hover .portfolio-overlay { background: rgba(31, 99, 146, 0.9); }
+    .theme-toggle-btn { background: none; border: none; font-size: 1.2rem; cursor: pointer; color: #1f6392; margin-left: 1rem; }
+    .project-tech { display: inline-block; background: #e1f0f7; padding: 3px 10px; border-radius: 15px; font-size: 0.7rem; margin: 2px; }
+    html[data-theme="dark"] .project-tech { background: #1f2f44; color: #7fb7ff; }
+  </style>
+</head>
+
+<body class="portfolio-page">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename" style="font-size: 1.5rem; font-weight: 700;">🛡️ Mohamed Farih</h1>
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+      <div class="header-social-links">
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-github"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <button id="themeToggle" class="theme-toggle-btn"><i class="bi bi-moon-fill"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section id="portfolio" class="portfolio section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Security Projects</h2>
+        <p>Showcasing my work in vulnerability assessment, penetration testing, and security automation</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
+            <li data-filter="*" class="filter-active">All Projects</li>
+            <li data-filter=".filter-vapt">VAPT</li>
+            <li data-filter=".filter-automation">Security Automation</li>
+            <li data-filter=".filter-web">Web Security</li>
+            <li data-filter=".filter-tools">Security Tools</li>
+          </ul>
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
+            
+
+
+
+            <!-- User project: Farih site index -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="https://placehold.co/600x400/1f6392/white?text=Farih+Homepage" alt="Farih Homepage" class="img-fluid">
+                  <div class="portfolio-overlay">
+                    <a href="assets/projects/farih/farih-index.html" class="portfolio-details-link" target="_blank" rel="noopener"><i class="bi bi-link"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h4>Farih - Homepage</h4>
+                  <p>Personal project (homepage)</p>
+                  <div class="portfolio-tags mt-2">
+                    <span class="project-tech">HTML/CSS</span>
+                    <span class="project-tech">Portfolio</span>
+                  </div>
+                  <a href="assets/projects/farih/farih-index.html" class="btn btn-primary mt-3" target="_blank" rel="noopener">View Project</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- User project: Farih login page -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-tools">
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="https://placehold.co/600x400/1f6392/white?text=Farih+Login" alt="Login Project" class="img-fluid">
+                  <div class="portfolio-overlay">
+                    <a href="assets/projects/farih/farih-login.html" class="portfolio-details-link" target="_blank" rel="noopener"><i class="bi bi-link"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <h4>Farih - Login</h4>
+                  <p>Login page from your project</p>
+                  <div class="portfolio-tags mt-2">
+                    <span class="project-tech">HTML/CSS/JS</span>
+                  </div>
+                  <a href="assets/projects/farih/farih-login.html" class="btn btn-primary mt-3" target="_blank" rel="noopener">View Project</a>
+                </div>
+              </div>
+            </div>
+
+
+
+
+          </div>
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="400">
+          <a href="contact.html" class="btn btn-primary">Discuss Your Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Showcase -->
+    <section id="certifications" class="certifications section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Certifications</h2>
+        <p>Verified certifications and training for cybersecurity skills and professional readiness.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-shield-lock-fill"></i>
+              </div>
+              <h5 class="cert-card-title">Ethical Hacking</h5>
+              <p class="cert-card-desc">IITM Pravatak</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/ethical-hacking-iitm-pravatak.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-award-fill"></i>
+              </div>
+              <h5 class="cert-card-title">NSDC Certification</h5>
+              <p class="cert-card-desc">Ethical Hacking (Grade C)</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/nsdc-ethical-hacking-grade-c.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-laptop-fill"></i>
+              </div>
+              <h5 class="cert-card-title">Cyber Security Workshop</h5>
+              <p class="cert-card-desc">Ditto Security</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/cyber-security-workshop-ditto-security.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-journal-bookmark-fill"></i>
+              </div>
+              <h5 class="cert-card-title">Internship Preparation</h5>
+              <p class="cert-card-desc">Internshala</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/internship-preparation-internshala.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Mohamed Farih</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-github"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+      </div>
+      <div class="credits">Designed with <i class="bi bi-shield-heart"></i> for Cybersecurity Excellence</div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    function setTheme(theme) {
+      html.setAttribute('data-theme', theme);
+      localStorage.setItem('theme', theme);
+      const icon = themeToggle.querySelector('i');
+      icon.className = theme === 'dark' ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
+    }
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    setTheme(savedTheme);
+    themeToggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      setTheme(current === 'dark' ? 'light' : 'dark');
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+.hero .floating-elements,
+.hero .hero-image .floating-elements,
+.hero .hero-image .floating-elements .floating-card,
+.floating-elements,
+.floating-card,
+.typed,
+.typed-cursor,
+span.typed {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Ensure hero image layout remains stable when badges are hidden */
+.hero .hero-image .image-wrapper {
+  position: relative;
+}

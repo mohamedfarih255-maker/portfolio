@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Mohamed Farih | Cybersecurity Professional Portfolio</title>
+  <meta name="description" content="Mohamed Farih - Cybersecurity Professional specializing in VAPT, Ethical Hacking, Penetration Testing, and Security Automation.">
+  <meta name="keywords" content="cybersecurity, ethical hacking, VAPT, penetration testing, security, portfolio, Mohamed Farih">
+  <meta name="author" content="Mohamed Farih">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/hide-hero.css" rel="stylesheet">
+
+  <style>
+    /* Custom Cybersecurity Theme Overrides */
+    .header {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      color: #1f6392;
+    }
+    .header .logo h1,
+    .header .navmenu a,
+    .header .header-social-links a,
+    .header .theme-toggle-btn,
+    .header .mobile-nav-toggle {
+      color: #1f6392 !important;
+    }
+    .header .navmenu a:hover,
+    .header .navmenu .active {
+      color: #0f4b6e !important;
+    }
+    html[data-theme="dark"] {
+      --background-color: #050b11;
+      --default-color: #e7f2f7;
+      --heading-color: #ffffff;
+      --accent-color: #74a3d4;
+      --surface-color: #111a24;
+      --contrast-color: #ffffff;
+      --nav-color: #e7f2f7;
+      --nav-hover-color: #92b8f0;
+      --nav-mobile-background-color: #142032;
+      --nav-dropdown-background-color: #111a24;
+      --nav-dropdown-color: #e7f2f7;
+      --nav-dropdown-hover-color: #92b8f0;
+    }
+    html[data-theme="dark"] .header {
+      background: rgba(17, 28, 45, 0.95);
+    }
+    html[data-theme="dark"] .header .logo h1,
+    html[data-theme="dark"] .header .navmenu a,
+    html[data-theme="dark"] .header .header-social-links a,
+    html[data-theme="dark"] .header .theme-toggle-btn,
+    html[data-theme="dark"] .header .mobile-nav-toggle {
+      color: #e7f2f7 !important;
+    }
+    html[data-theme="dark"] .header .navmenu a:hover,
+    html[data-theme="dark"] .header .navmenu .active {
+      color: #8ab8e0 !important;
+    }
+    .highlight {
+      color: #1f6392;
+      font-weight: 700;
+    }
+    .btn-primary {
+      background: #1f6392;
+      border-color: #1f6392;
+    }
+    .btn-primary:hover {
+      background: #0f4b6e;
+      border-color: #0f4b6e;
+    }
+    .btn-outline {
+      border-color: #1f6392;
+      color: #1f6392;
+    }
+    .btn-outline:hover {
+      background: #1f6392;
+      color: white;
+    }
+    .social-links a:hover {
+      color: #1f6392 !important;
+    }
+    .skill-item .progress-bar {
+      background: #1f6392;
+    }
+    .timeline-item .dot {
+      background: #1f6392;
+    }
+    .testimonial-item .stars i {
+      color: #ffc107;
+    }
+    .service-item:hover .service-icon i {
+      color: #1f6392;
+    }
+    .portfolio-filters .filter-active {
+      background: #1f6392;
+      color: white;
+    }
+    .theme-toggle-btn {
+      background: none;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      margin-left: 1rem;
+      color: #1f6392;
+    }
+    .floating-badge {
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    .typed-cursor {
+      font-size: 2rem;
+      opacity: 1;
+      animation: blink 0.7s infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename" style="font-size: 1.5rem; font-weight: 700;">🛡️ Mohamed Farih</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="github"><i class="bi bi-github"></i></a>
+        <button id="themeToggle" class="theme-toggle-btn"><i class="bi bi-moon-fill"></i></button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 align-items-center">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="hero-content">
+              <span class="badge bg-primary mb-3 px-3 py-2" style="background: #1f6392 !important;">🔐 Cybersecurity Professional</span>
+              <h1 data-aos="fade-up" data-aos-delay="200">I'm <span class="highlight">Mohamed Farih</span></h1>
+              <h2 data-aos="fade-up" data-aos-delay="300">
+                <span class="typed" data-typed-items="Ethical Hacker, VAPT Specialist, Penetration Tester, Security Researcher"></span>
+                <span class="typed-cursor">|</span>
+              </h2>
+              <p data-aos="fade-up" data-aos-delay="400">Aspiring cybersecurity professional with strong foundation in cyber defense. Specializing in identifying vulnerabilities, automating security workflows, and building secure web experiences.</p>
+              <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
+                <a href="portfolio.html" class="btn btn-primary">View My Work</a>
+                <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+                <button id="downloadResume" class="btn btn-outline"><i class="bi bi-download"></i> Resume</button>
+              </div>
+              <div class="social-links mt-4" data-aos="fade-up" data-aos-delay="600">
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+                <a href="#"><i class="bi bi-github"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+                <a href="#"><i class="bi bi-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <div class="hero-image" data-aos="zoom-in" data-aos-delay="300">
+              <div class="image-wrapper text-center">
+                <img src="C:\Users\vigne\OneDrive\Desktop\Farih\IMG_6730.jpg.jpeg" alt="Mohamed Farih" class="img-fluid rounded-circle" style="width: 350px; height: 350px; object-fit: cover; border: 4px solid #1f6392;">
+                <div class="floating-elements">
+                  <div class="floating-card design floating-badge" style="position: absolute; top: 10%; left: 5%; background: #1f6392; color: white; padding: 8px 16px; border-radius: 30px;">
+                    <i class="bi bi-shield-check"></i>
+                    <span>VAPT</span>
+                  </div>
+                  <div class="floating-card code floating-badge" style="position: absolute; bottom: 20%; right: 5%; background: #1f6392; color: white; padding: 8px 16px; border-radius: 30px; animation-delay: 1s;">
+                    <i class="bi bi-code-slash"></i>
+                    <span>Python</span>
+                  </div>
+                  <div class="floating-card creativity floating-badge" style="position: absolute; top: 50%; right: 0%; background: #0f4b6e; color: white; padding: 8px 16px; border-radius: 30px; animation-delay: 2s;">
+                    <i class="bi bi-bug"></i>
+                    <span>Bug Hunter</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Me</h2>
+        <p>Dedicated cybersecurity professional committed to securing digital ecosystems through ethical hacking and continuous learning</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row">
+          <div class="col-lg-12">
+            <p>I'm Mohamed Farih, a cybersecurity enthusiast currently pursuing B.Tech in CSE (Cyber Security) at B.S. Abdur Rahman Crescent Institute of Science and Technology. My passion lies in identifying security vulnerabilities, conducting penetration tests, and helping organizations build robust security postures.</p>
+            <p class="mt-3">During my internship at Interahala, I performed web application penetration testing using Burp Suite and OWASP ZAP, automated VAPT reporting processes, and collaborated with development teams to implement security fixes. I'm constantly engaged in CTF challenges and security labs to sharpen my skills.</p>
+            <div class="row mt-4">
+              <div class="col-md-6">
+                <ul class="list-unstyled">
+                  <li><i class="bi bi-check-circle-fill text-primary me-2"></i> <strong>Email:</strong> mohamedfarih255@gmail.com</li>
+                  <li><i class="bi bi-check-circle-fill text-primary me-2"></i> <strong>Phone:</strong> +91 9944759312</li>
+                  <li><i class="bi bi-check-circle-fill text-primary me-2"></i> <strong>Location:</strong> Chennai, India</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul class="list-unstyled">
+                  <li><i class="bi bi-check-circle-fill text-primary me-2"></i> <strong>Education:</strong> B.Tech CSE (Cyber Security)</li>
+                  <li><i class="bi bi-check-circle-fill text-primary me-2"></i> <strong>Availability:</strong> Open for internships & freelance</li>
+                  <li><i class="bi bi-check-circle-fill text-primary me-2"></i> <strong>Languages:</strong> English, Tamil</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /About Section -->
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Certifications</h2>
+        <p>Verified technical certifications and training achievements in cybersecurity.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-shield-lock-fill"></i>
+              </div>
+              <h5 class="cert-card-title">Ethical Hacking</h5>
+              <p class="cert-card-desc">IITM Pravatak</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/ethical-hacking-iitm-pravatak.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-award-fill"></i>
+              </div>
+              <h5 class="cert-card-title">NSDC Certification</h5>
+              <p class="cert-card-desc">Ethical Hacking (Grade C)</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/nsdc-ethical-hacking-grade-c.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-laptop-fill"></i>
+              </div>
+              <h5 class="cert-card-title">Cyber Security Workshop</h5>
+              <p class="cert-card-desc">Ditto Security</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/cyber-security-workshop-ditto-security.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card cert-card h-100 p-4">
+              <div class="cert-card-icon">
+                <i class="bi bi-journal-bookmark-fill"></i>
+              </div>
+              <h5 class="cert-card-title">Internship Preparation</h5>
+              <p class="cert-card-desc">Internshala</p>
+              <span class="cert-card-date">2024</span>
+              <a href="assets/docs/certificates/internship-preparation-internshala.pdf" class="btn btn-primary cert-card-link mt-auto" target="_blank" rel="noopener">View Certificate</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Certifications Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section dark-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="avatars d-flex align-items-center">
+              <div class="stats-text">
+                <h3>My Journey in Numbers</h3>
+                <p>Building experience through hands-on practice and continuous learning</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="row counters">
+              <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <h2><span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter"></span>+</h2>
+                <p>Security Projects</p>
+              </div>
+
+              <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+                <h2><span data-purecounter-start="0" data-purecounter-end="50" data-purecounter-duration="1" class="purecounter"></span>+</h2>
+                <p>Vulnerabilities Found</p>
+              </div>
+
+              <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
+                <h2><span data-purecounter-start="0" data-purecounter-end="10" data-purecounter-duration="1" class="purecounter"></span>+</h2>
+                <p>Certifications & Workshops</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Technical Skills</h2>
+        <p>Core competencies and tools I specialize in for cybersecurity assessments</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4 skills-animation">
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-box">
+              <h3>Burp Suite</h3>
+              <p>Web application penetration testing and vulnerability scanning</p>
+              <span class="text-end d-block">85%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-box">
+              <h3>Python</h3>
+              <p>Security scripting and automation for VAPT workflows</p>
+              <span class="text-end d-block">80%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-box">
+              <h3>Kali Linux</h3>
+              <p>Penetration testing and security assessment environment</p>
+              <span class="text-end d-block">85%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-box">
+              <h3>OWASP Top 10</h3>
+              <p>Web application security testing methodology</p>
+              <span class="text-end d-block">90%</span>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Security Services</h2>
+        <p>Professional cybersecurity services I offer to help secure your digital assets</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center g-5">
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-right" data-aos-delay="100">
+            <div class="service-item">
+              <div class="service-icon">
+                <i class="bi bi-shield-shaded"></i>
+              </div>
+              <div class="service-content">
+                <h3>Vulnerability Assessment</h3>
+                <p>Comprehensive security scanning and vulnerability identification across web applications and networks.</p>
+                <a href="service-details.html" class="service-link">
+                  <span>Learn More</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item">
+              <div class="service-icon">
+                <i class="bi bi-bug"></i>
+              </div>
+              <div class="service-content">
+                <h3>Penetration Testing</h3>
+                <p>Simulated cyber attacks to identify exploitable vulnerabilities before malicious actors do.</p>
+                <a href="service-details.html" class="service-link">
+                  <span>Learn More</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-left" data-aos-delay="100">
+            <div class="service-item">
+              <div class="service-icon">
+                <i class="bi bi-code-square"></i>
+              </div>
+              <div class="service-content">
+                <h3>Security Automation</h3>
+                <p>Automated security workflows and custom scripts for efficient vulnerability management.</p>
+                <a href="service-details.html" class="service-link">
+                  <span>Learn More</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Mohamed Farih</strong> <span>All Rights Reserved<br></span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-github"></i></a>
+        <a href="#"><i class="bi bi-envelope"></i></a>
+      </div>
+      <div class="credits">
+        Designed with <i class="bi bi-shield-heart"></i> for Cybersecurity Excellence
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    // Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    
+    function setTheme(theme) {
+      html.setAttribute('data-theme', theme);
+      localStorage.setItem('theme', theme);
+      const icon = themeToggle.querySelector('i');
+      icon.className = theme === 'dark' ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
+    }
+    
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    setTheme(savedTheme);
+    
+    themeToggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      setTheme(current === 'dark' ? 'light' : 'dark');
+    });
+    
+    // Typed.js initialization
+    const typedElement = document.querySelector('.typed');
+    if (typedElement) {
+      const typedStrings = typedElement.getAttribute('data-typed-items');
+      const strings = typedStrings ? typedStrings.split(',') : [];
+      new Typed('.typed', {
+        strings: strings,
+        typeSpeed: 80,
+        backSpeed: 50,
+        backDelay: 2000,
+        startDelay: 500,
+        loop: true,
+        showCursor: false
+      });
+    }
+    
+    // Download Resume
+    document.getElementById('downloadResume')?.addEventListener('click', () => {
+      const win = window.open('', '_blank');
+      win.document.write(`
+        <html><head><title>Mohamed Farih - Resume</title>
+        <style>body{font-family:Arial;padding:2rem;max-width:800px;margin:0 auto;} h1{color:#1f6392;}</style>
+        </head><body>
+        <h1>Mohamed Farih</h1>
+        <p><strong>Cybersecurity Professional | VAPT Specialist</strong></p>
+        <p>📧 mohamedfarih255@gmail.com | 📞 +91 9944759312 | 📍 Chennai, India</p>
+        <hr>
+        <h2>Education</h2>
+        <p><strong>B.Tech CSE (Cyber Security)</strong> - B.S. Abdur Rahman Crescent Institute (2022-2026) | CGPA: 6.5</p>
+        <h2>Experience</h2>
+        <p><strong>Ethical Hacking Intern @ Interahala</strong><br>Web App Penetration Testing, Burp Suite, OWASP ZAP, VAPT Automation</p>
+        <h2>Skills</h2>
+        <p>Burp Suite, Python, Kali Linux, Wireshark, OWASP Top 10, Network Security, Vulnerability Assessment</p>
+        <h2>Certifications</h2>
+        <p>Ethical Hacking - IITM Pravatak | NSDC Ethical Hacking | Ditto Security Workshop</p>
+        <hr>
+        <p>© Mohamed Farih - Cybersecurity Portfolio</p>
+        </body></html>
+      `);
+      win.document.close();
+      win.print();
+    });
+    
+    // Smooth scroll for navigation
+    document.querySelectorAll('.navmenu a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (href !== '#' && href !== '#') {
+          const target = document.querySelector(href);
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>
